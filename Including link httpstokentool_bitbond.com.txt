@@ -1,0 +1,2 @@
+"Connect"
+ https://tokentool.bitbond.com/distributenft/ethereum#:~:text=distribute%20an%20NFT%2C-,Connect,-Wallet%20first
